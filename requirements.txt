@@ -1,0 +1,11 @@
+kagglehub
+pandas
+scikit-learn
+numpy
+transformers
+datasets
+torch
+accelerate
+gradio
+streamlit
+plotly
